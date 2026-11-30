@@ -1,0 +1,6 @@
+{
+  "name": "ESP32-4848S040C Bitaxe Firmware Studio",
+  "description": "Firmware generator, 480x480 touchscreen simulator, and Web Serial USB flasher for the ESP32-4848S040C_I display monitoring and controlling a Bitaxe Gamma 602 miner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
